@@ -132,27 +132,6 @@ All Repositories [Link](https://github.com/Pymmdrza?tab=repositories)
 <p align="center">
 <img alt="line" src="https://raw.githubusercontent.com/Pymmdrza/Pymmdrza/data/img/rainbow.png" width="700"/>
 </p>
-<!-- Start Widget -->
-
-<!-- Algora Widget Start -->
-<p align="center">
-<a title="Algora of @Pymmdrza" href="https://algora.io/og/user/Pymmdrza"><img alt="Algora of @Pymmdrza" src="https://raw.githubusercontent.com/Pymmdrza/Pymmdrza/refs/heads/data/data/algora.png" width="700"/></a>
-
-<!-- Algora Widget End -->
-
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=95309780" target="_blank" style="display: block">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=95309780&image_size=auto&color_scheme=dark" width="815">
-    <img alt="Dashboard stats of @Pymmdrza" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=95309780&image_size=auto&color_scheme=light" width="815">
-  </picture>
-</p>
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
-
-<!-- End Widget's -->
-
-<p align="center">
-<img alt="line" src="https://raw.githubusercontent.com/Pymmdrza/Pymmdrza/data/img/rainbow.png" width="700"/>
-</p>
 
  [![](https://img.shields.io/keybase/btc/pymmdrza?style=plastic&color=orange&logo=bitcoin)]()
 
